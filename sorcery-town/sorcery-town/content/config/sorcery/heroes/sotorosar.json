@@ -1,0 +1,47 @@
+{
+	"sotorosar" : {
+		"class" : "soFreemason",
+		"female" : false,
+		"texts" : {
+			"name" : "Sorcery torosar",
+			"biography" : "nothing yet",
+			"specialty" : {
+				"description" : "{Ballista}\r\n\r\nIncreases Ballista by 1 and their Attack and Defense skills by 5% for every 5 levels (rounded up)",
+				"tooltip" : "Creature Bonus: Earth Ballista",
+				"name" : "Ballista"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/sotorosar/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/sotorosar/spec-large.png",
+			"large" : "sorcery/heroes/sotorosar/portrait-large.png",
+			"small" : "sorcery/heroes/sotorosar/portrait-small.png"
+		},
+       "spellbook" : [
+			"haste"
+		],
+		
+		"army" :
+		[
+			{ "creature" : "solv1", "min" : 9, "max" : 15 },
+			{ "creature" : "ballista", "min" :  1, "max" :  1 },
+			{ "creature" : "solv3", "min" :  3, "max" :  6 }
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "mysticism"
+			},
+			{
+				"level" : "basic",
+				"skill" : "ballistics"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "ballista",
+			"creatureLevel" : 5
+		}
+	}
+}

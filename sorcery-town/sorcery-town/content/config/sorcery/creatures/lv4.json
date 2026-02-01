@@ -1,0 +1,94 @@
+{
+	"solv4":
+	{
+		"name" :
+		{
+			"plural" : "Hermits",
+			"singular" : "Hermit"
+		},
+		"advMapAmount" :
+		{
+			"max" : 16,
+			"min" : 8
+		},
+		"faction" : "sorcery",
+		"upgrades":
+		[
+			"solv4up"
+		],
+        "level" : 4,
+		"attack" : 10,
+		"defense" : 8,
+		"damage" :
+		{
+			 "min" : 7,
+			 "max" : 9
+		},
+		"growth" : 4,
+		"hitPoints" : 25,
+		"speed" : 6,
+		"shots" : 18,
+		"aiValue" : 903,
+		"fightValue" : 888,
+		"cost" :
+		{
+			"gold" : 320
+		},
+		"graphics" :
+		{
+			"animation" : "sorcery/battle/lv4.def",
+			"map" : "sorcery/map/lv4.def",
+			"iconSmall" : "sorcery/iconsSmall/lv4.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv4.bmp",
+			"timeBetweenFidgets" : 1,
+			"animationTime" :
+			{
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" :
+			{
+				"projectile" : "CPRZEAX.DEF",
+				"attackClimaxFrame" : 7,
+				"offset" :
+				{
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
+				},
+				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+			}
+		},	
+		"sound" :
+		{
+			"attack": "MONKATTK.wav",
+			"defend": "MONKDFND.wav",
+			"killed": "MONKKILL.wav",
+			"move": "MONKMOVE.wav",
+			"shoot": "MONKSHOT.wav",
+			"wince": "MONKWNCE.wav"
+         },
+		"abilities" :
+		{
+			
+		   "canShoot" :
+			{
+				"type" : "SHOOTER"
+			},
+		    "immuneToMind" : 
+			{
+				"type" : "MIND_IMMUNITY"
+			},
+			"reduceSpellCost" : 
+			{
+				"type" : "CHANGES_SPELL_COST_FOR_ALLY",
+				"val" :  2
+			}
+		}	
+	}
+}
+

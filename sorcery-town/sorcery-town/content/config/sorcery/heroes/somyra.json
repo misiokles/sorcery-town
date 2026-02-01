@@ -1,0 +1,44 @@
+{
+	"somyra" : {
+		"class" : "soWitch",
+		"female" : false,
+		"texts" : {
+			"name" : "Sorcery Myra",
+			"biography" : "nothing yet",
+			"specialty" :
+			{
+				"description" : "Casts Frost Ring with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units.)",
+				"tooltip" : "Spell Bonus: Frost Ring",
+				"name" : "Frost Ring"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/somyra/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/somyra/spec-large.png",
+			"large" : "sorcery/heroes/somyra/portrait-large.png",
+			"small" : "sorcery/heroes/somyra/portrait-small.png"
+		},
+        "spellbook": [ "frostRing" ],
+		"army" :
+		[
+			{ "creature" : "solv1", "min" : 9, "max" : 15 },
+			{ "creature" : "solv2", "min" :  6, "max" :  9 },
+			{ "creature" : "solv3", "min" :  3, "max" :  6 }
+		],
+      "skills":
+		[
+			{ "skill" : "wisdom", "level": "basic" },
+			{ "skill" : "intelligence", "level": "basic" }
+		],
+      "specialty" : {
+			"bonuses" : {
+				"frostRing" : {
+					"subtype" : "spell.frostRing",
+					"type" : "SPECIAL_SPELL_LEV",
+					"updater" : "TIMES_HERO_LEVEL",
+					"val" : 3
+		        }
+			}
+		}
+	}
+}

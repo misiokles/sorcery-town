@@ -1,0 +1,46 @@
+{
+	"soastral" : {
+		"class" : "soFreemason",
+		"female" : false,
+		"texts" : {
+			"name" : "Sorcery Astral",
+			"biography" : "nothing yet",
+			"specialty" : {
+				"description" : "{Magicians or Enchanters}\r\n\r\nIncreases Speed of any Magicians or Enchanters by 1 and their Attack and Defense skills by 5% for every 6 levels (rounded up)",
+				"tooltip" : "Creature Bonus: Magicians",
+				"name" : "Magicians"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/soastral/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/soastral/spec-large.png",
+			"large" : "sorcery/heroes/soastral/portrait-large.png",
+			"small" : "sorcery/heroes/soastral/portrait-small.png"
+		},
+
+		"spellbook" : [
+			"haste"
+		],
+		"army" :
+		[
+			{ "creature" : "solv1", "min" : 9, "max" : 15 },
+			{ "creature" : "solv2", "min" :  6, "max" :  9 },
+			{ "creature" : "solv3", "min" :  3, "max" :  6 }
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			},
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "solv6"
+		}
+	}
+}

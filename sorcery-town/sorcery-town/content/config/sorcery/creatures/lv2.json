@@ -1,0 +1,63 @@
+{
+	"solv2" : {
+		"name" : {
+			"plural" : "Gargoyles",
+			"singular" : "Gargoyle"
+		},
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 16
+		},
+		"faction" : "sorcery",
+		"horde" : 4,
+		"aiValue" : 227,
+		"attack" : 6,
+		"hasDoubleWeek" : true,
+		"cost" : {
+			"gold" : 130
+		},
+		"damage" : {
+			"max" : 3,
+			"min" : 2
+		},
+		"defense" : 6,
+		"fightValue" : 233,
+		"graphics" : {
+			"animation" : "sorcery/battle/lv2.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "sorcery/map/lv2.def",
+			"iconSmall" : "sorcery/iconsSmall/lv2.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv2.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 9,
+		"hitPoints" : 16,
+		"level" : 2,
+		"upgrades" : [
+			"solv2up"
+		],
+		"sound" : {
+			"attack": "SGRGATTK.wav",
+			"defend": "SGRGDFND.wav",
+			"killed": "SGRGKILL.wav",
+			"move": "SGRGMOVE.wav",
+			"wince": "SGRGWNCE.wav"
+		},
+		"speed" : 6,
+		"abilities":
+		{
+			"gargoyle" :
+			{
+				"type" : "GARGOYLE"
+			},
+			"canFly" :
+			{
+				"type" : "FLYING"
+			}
+		}
+	}
+}

@@ -1,0 +1,51 @@
+{
+	"solv1" : {
+		"name" : {
+			"plural" : "Gremlins",
+			"singular" : "Gremlin"
+		},
+		"advMapAmount" : {
+			"max" : 50,
+			"min" : 20
+		},
+		"faction" : "sorcery",
+		"aiValue" : 104,
+		"attack" : 3,
+		"cost" : {
+			"gold" : 25
+		},
+		"damage" : {
+			"max" : 2,
+			"min" : 1
+		},
+		"defense" : 3,
+		"fightValue" : 115,
+		"graphics" : {
+			"animation" : "sorcery/battle/lv1.def",
+			"map" : "sorcery/map/lv1.def",
+			"iconSmall" : "sorcery/iconsSmall/lv1.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv1.bmp",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 16,
+		"hitPoints" : 4,
+		"speed" : 6,
+		"level" : 1,
+		"upgrades" : [
+			"solv1up"
+		],
+		"sound" : {
+			"attack": "AGRMATTK.wav",
+			"defend": "AGRMDFND.wav",
+			"killed": "AGRMKILL.wav",
+			"move": "AGRMMOVE.wav",
+			"shoot": "AGRMSHOT.wav",
+			"wince": "AGRMWNCE.wav"
+		}
+	}
+}

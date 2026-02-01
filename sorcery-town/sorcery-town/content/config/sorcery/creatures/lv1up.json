@@ -1,0 +1,56 @@
+{
+	"solv1up" : {
+		"name" : {
+			"plural" : "Gloom Gremlins",
+			"singular" : "Gloom Gremlin"
+		},
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 20
+		},
+		"faction" : "sorcery",
+		"aiValue" : 116,
+		"attack" : 4,
+		"cost" : {
+			"gold" : 45
+		},
+		"damage" : {
+			"max" : 3,
+			"min" : 2
+		},
+		"defense" : 4,
+		"fightValue" : 128,
+		"graphics" : {
+			"animation" : "sorcery/battle/lv1up.def",
+			"map" : "sorcery/map/lv1up.def",
+			"iconSmall" : "sorcery/iconsSmall/lv1up.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv1up.bmp",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 16,
+		"hitPoints" : 4,
+		"level" : 1,
+		"sound" : {
+			"attack": "MGRMATTK.wav",
+			"defend": "MGRMDFND.wav",
+			"killed": "MGRMKILL.wav",
+			"move": "MGRMMOVE.wav",
+			"shoot": "MGRMSHOT.wav",
+			"wince": "MGRMWNCE.wav"
+		},
+		"speed" : 9,
+		"abilities" :
+		{
+			"magicResistance" :
+			{
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 20
+			}
+		}
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"soserena" : {
+		"class" : "soWitch",
+		"female" : false,
+		"texts" : {
+			"name" : "Sorcery Serena",
+			"biography" : "nothing yet",
+			"specialty" : {
+				"description" : "{Eagle Eye}\r\n\r\nReceives a 5% per level bonus to Eagle Eye skill percentage.",
+				"tooltip" : "Secondary skill bonus: Eagle Eye",
+				"name" : "Eagle Eye"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/soserena/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/soserena/spec-large.png",
+			"large" : "sorcery/heroes/soserena/portrait-large.png",
+			"small" : "sorcery/heroes/soserena/portrait-small.png"
+		},
+
+		"spellbook" : [
+			"haste"
+		],
+		"army" :
+		[
+			{ "creature" : "solv1", "min" : 9, "max" : 15 },
+			{ "creature" : "solv2", "min" :  6, "max" :  9 },
+			{ "creature" : "solv3", "min" :  3, "max" :  6 }
+		],
+
+		"skills":
+		[
+			{ "skill" : "wisdom", "level": "basic" },
+			{ "skill" : "eagleEye", "level": "basic" }
+		],
+		"specialty" : {
+			"secondary" : "eagleEye"
+		}
+	}
+}

@@ -1,0 +1,68 @@
+{
+	"name" : "Sorcery",
+	"description" : "Sorcery Town",
+	"author" : "VCMI port acidchalk.",
+	"contact" : "",
+	"version" : "0.00",
+	"modType" : "Town",
+	"changelog" :
+    {
+    },
+	"factions" :
+	[
+		"config/sorcery/town/buildings.json",
+		"config/sorcery/town/faction.json",
+		"config/sorcery/town/siege.json",
+		"config/sorcery/town/spells.json",
+		"config/sorcery/town/structures.json",
+		"config/sorcery/town/puzzle.json"
+
+	],
+	"creatures" :
+	[
+		"config/sorcery/creatures/lv1.json",
+		"config/sorcery/creatures/lv1up.json",
+        "config/sorcery/creatures/lv2.json",
+		"config/sorcery/creatures/lv2up.json",
+		"config/sorcery/creatures/lv3.json",
+		"config/sorcery/creatures/lv3up.json",
+        "config/sorcery/creatures/lv4.json",
+		"config/sorcery/creatures/lv4up.json",
+		"config/sorcery/creatures/lv5.json",
+		"config/sorcery/creatures/lv5up.json",
+		"config/sorcery/creatures/lv6.json",
+		"config/sorcery/creatures/lv6up.json",
+		"config/sorcery/creatures/lv7.json",
+		"config/sorcery/creatures/lv7up.json",
+        "config/sorcery/creatures/Enchanter.json",    
+	 
+	   
+	],
+	"heroClasses" :
+	[
+		"config/sorcery/classes/freemason.json",
+		"config/sorcery/classes/witch.json"
+
+	],
+
+	"heroes" :
+	[
+		"config/sorcery/heroes/soaine.json",
+		"config/sorcery/heroes/soastral.json",
+		"config/sorcery/heroes/socyra.json",
+		"config/sorcery/heroes/sofafner.json",
+		"config/sorcery/heroes/sohalon.json",
+		"config/sorcery/heroes/soiona.json",
+		"config/sorcery/heroes/sojosephine.json",
+		"config/sorcery/heroes/somerini.json",
+		"config/sorcery/heroes/somyra.json",
+		"config/sorcery/heroes/sorissa.json",
+		"config/sorcery/heroes/sosarakin.json",
+		"config/sorcery/heroes/soserena.json",
+		"config/sorcery/heroes/sothane.json",
+		"config/sorcery/heroes/sotheodorus.json",
+		"config/sorcery/heroes/sotorosar.json",
+		"config/sorcery/heroes/sowilfrey.json",
+	],
+	"objects" : [ "config/sorcery/dwellings"  ]
+}

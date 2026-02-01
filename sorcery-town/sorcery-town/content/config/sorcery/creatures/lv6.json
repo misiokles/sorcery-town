@@ -1,0 +1,89 @@
+{
+	"solv6":
+	{
+		"name" :
+		{
+			"plural" : "Magicians",
+			"singular" : "Magician"
+		},
+		"advMapAmount" :
+		{
+			"max" : 16,
+			"min" : 8
+		},
+		"faction" : "sorcery",
+		"upgrades":
+		[
+			"solv6up"
+		],
+        "level" : 6,
+		"attack" : 13,
+		"defense" : 15,
+		"damage" :
+		{
+			 "min" : 18,
+			 "max" : 20
+		},
+		"growth" : 4,
+		"hitPoints" : 70,
+		"speed" : 7,
+		"shots" : 26,
+		"aiValue" : 903,
+		"fightValue" : 888,
+		"cost" :
+		{
+			"gold" : 1030
+		},
+		"graphics" :
+		{
+			"animation" : "sorcery/battle/lv6.def",
+			"map" : "sorcery/map/lv6.def",
+			"iconSmall" : "sorcery/iconsSmall/lv6.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv6.bmp",
+			"timeBetweenFidgets" : 1,
+			"animationTime" :
+			{
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" :
+			{
+				"projectile" : "CPRZEAX.DEF",
+				"attackClimaxFrame" : 8,
+				"offset" :
+				{
+					"upperX" : 50,
+					"upperY" : -50,
+					"middleX" : 50,
+					"middleY" : -50,
+					"lowerX" : 50,
+					"lowerY" : -50
+				},
+				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+			}
+		},	
+		"sound" :
+		{
+			"attack" : "ENCHATTK.wav",
+			"defend" : "ENCHDFND.wav",
+			"killed" : "ENCHKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "ENCHWNCE.wav"
+         },
+		"abilities" :
+		{
+			
+		   "canShoot" :
+			{
+				"type" : "SHOOTER"
+			},
+		    "immuneToMind" : 
+			{
+				"type" : "MIND_IMMUNITY"
+			}
+		}	
+	}
+}
+

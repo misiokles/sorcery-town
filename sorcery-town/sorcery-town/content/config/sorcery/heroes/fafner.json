@@ -1,0 +1,42 @@
+{
+	"fafner" : {
+		"class" : "soFreemason",
+		"female" : false,
+		"texts" : {
+			"name" : "fafner",
+			"biography" : "nothing yet",
+			"specialty" : {
+				"description" : "{Mercenaries or Renegades}\r\n\r\nIncreases Speed of any Mercenaries or Renegades by 1 and their Attack and Defense skills by 5% for every 5 levels (rounded up)",
+				"tooltip" : "Creature Bonus: Mercenaries",
+				"name" : "Mercenaries"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/fafner/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/fafner/spec-large.png",
+			"large" : "sorcery/heroes/fafner/portrait-large.png",
+			"small" : "sorcery/heroes/fafner/portrait-small.png"
+		},
+		"army" :
+		[
+			{ "creature" : "solv1", "min" : 9, "max" : 15 },
+			{ "creature" : "solv2", "min" :  6, "max" :  9 },
+			{ "creature" : "solv3", "min" :  3, "max" :  6 }
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "scholar"
+			},
+			{
+				"level" : "basic",
+				"skill" : "intelligence"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "solv5"
+		}
+	}
+}

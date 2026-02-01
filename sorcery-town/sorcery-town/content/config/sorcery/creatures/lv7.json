@@ -1,0 +1,83 @@
+{
+	"solv7":
+	{
+		"name" :
+		{
+			"plural" : "Red Dragons",
+			"singular" : "Red Dragon"
+		},
+		"advMapAmount" :
+		{
+			 "max" : 8,
+			 "min" : 3
+		},
+		"faction" : "sorcery",
+        "upgrades": ["solv7up"],
+		"aiValue" : 4000,
+		"attack" : 19,
+		"cost" :
+		{
+			"gold" : 2500,
+			"gems" : 1
+		},
+		"damage" :
+		{
+			"max" : 45,
+			"min" : 40
+		},
+		"defense" : 19,
+		"fightValue" : 4635,
+		"graphics" :
+		{
+			"animation" : "sorcery/battle/lv7.def",
+			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"map" : "sorcery/map/lv7.def",
+			"iconSmall" : "sorcery/iconsSmall/lv7.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv7.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 200,
+		"level" : 7,
+		"sound" :
+		{
+			"attack": "RDDRATTK.wav",
+			"defend": "RDDRDFND.wav",
+			"killed": "RDDRKILL.wav",
+			"move": "RDDRMOVE.wav",
+			"wince": "RDDRWNCE.wav"
+		},
+		"speed" : 12,
+		"abilities":
+		{
+			"dragon" : 
+			{
+				"type" : "DRAGON_NATURE"
+			},
+			"dragonSkeleton" : 
+			{
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
+			},
+			"canFly" :
+			{
+				"type" : "FLYING"
+			},
+			"twoHexAttackBreath" :
+			{
+				"type" : "TWO_HEX_ATTACK_BREATH"
+			},
+			"spellImmunity" :
+			{
+				"type" : "LEVEL_SPELL_IMMUNITY",
+				"val" : 3
+			},
+			"KING_1" : // Will be affected by Slayer with no expertise
+			{
+				"type" : "KING",
+				"val" : 0
+			}
+		}
+	}
+}

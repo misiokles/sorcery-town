@@ -1,0 +1,463 @@
+{
+	"sorcery" :
+	{
+		"town" :
+		{
+			"buildings" :
+			{
+				"mageGuild1" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 1",
+					"cost" :
+					{
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					}
+				},
+				"mageGuild2" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 2",
+					"cost" :
+					{
+						"wood" : 5,
+						"mercury" : 4,
+						"ore" : 5,
+						"sulfur" : 4,
+						"crystal" : 4,
+						"gems" : 4,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild1"
+				},
+				"mageGuild3" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 3",
+					"cost" :
+					{
+						"wood" : 5,
+						"mercury" : 6,
+						"ore" : 5,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild2"
+				},
+				"mageGuild4" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 4",
+					"cost" :
+					{
+						"wood" : 5,
+						"mercury" : 8,
+						"ore" : 5,
+						"sulfur" : 8,
+						"crystal" : 8,
+						"gems" : 8,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild3"
+				},
+				"mageGuild5" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 5",
+					"cost" :
+					{
+						"wood" : 5,
+						"mercury" : 10,
+						"ore" : 5,
+						"sulfur" : 10,
+						"crystal" : 10,
+						"gems" : 10,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild4"
+				},	
+				"tavern" :
+				{
+					"name" : "Tavern",
+					"description" : "The Tavern increases morale for troops defending the city.",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 500
+					}
+				},
+				"fort" :
+				{
+					"name" : "Fort",
+					"description" : "The Fort provides your town with defensive walls.",
+					"cost" :
+					{
+						"wood" : 20,
+						"ore" : 20,
+						"gold" : 5000
+					}
+				},
+				"citadel" :
+				{
+					"name" : "Citadel",
+					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
+					"cost" :
+					{
+						"ore" : 5,
+						"gold" : 2500
+					},
+					"upgrades" : "fort"
+				},
+				"castle" :
+				{
+					"name" : "Castle",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"cost" :
+					{
+						"wood" : 10,
+						"ore" : 10,
+						"gold" : 5000
+					},
+					"upgrades" : "citadel"
+				},
+				"villageHall" :
+				{
+					"name" : "Village Hall",
+					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
+					"mode" : "auto"
+				},
+				"townHall" :
+				{
+					"name" : "Town Hall",
+					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+					"cost" :
+					{
+						"gold" : 2500
+					},
+					"requires" : [ "tavern" ],
+					"upgrades" : "villageHall"
+				},
+				"cityHall" :
+				{
+					"name" : "City Hall",
+					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+					"cost" :
+					{
+						"gold" : 5000
+					},
+					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
+					"upgrades" : "townHall"
+				},
+				"capitol" :
+				{
+					"name" : "Capitol",
+					"description" : "The Capitol earns your kingdom 4000 gold per day.",
+					"cost" :
+					{
+						"gold" : 10000
+					},
+					"requires" : [ "castle" ],
+					"upgrades" : "cityHall"
+				},
+				"marketplace" :
+				{
+					"name" : "Marketplace",
+					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 500
+					}
+				},
+				"resourceSilo" :
+				{
+					"description" : "The Resource Silo provides you with an additional +1 mercury each day.",
+					"name" : "Resource Silo",
+					"produce": { "mercury": 1 },
+					"cost" :
+					{
+						"ore" : 5,
+						"gold" : 5000
+					},
+					"requires" : [ "marketplace" ]
+				},
+				"blacksmith" :
+				{
+					"description" : "The Blacksmith provides your armies with Ammo Cart.",
+					"warMachine" : "ammoCart",
+					"name" : "Blacksmith",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 1000
+					}
+				},
+				"special1" :
+				{
+					"description" : "Artifact Tradermerchants you can exchange resources (including gold) for artifacts..",
+					"name" : "Artifact Trader",
+					"cost" : {
+						"gold" : 10000
+					},
+					"requires" : [ "marketplace" ],
+					"marketModes" : ["resource-artifact", "artifact-resource"]
+				},
+				"horde1" : {
+					"description" : "The Chisel of the Sculptor increases Gargoyles production by 4 per week.",
+					"name" : "Chisel of the Sculptor",
+					"cost" : {
+						"ore" : 10,
+						"gold" : 2000
+					},
+					"upgrades" : "dwellingLvl2",
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
+				},
+				"horde1Upgr" : {
+					"description" : "The Chisel of the Sculptor increases Black Gargoyles production by 4 per week.",
+					"name" : "Chisel of the Sculptor",
+					"cost" : {
+						"ore" : 10,
+						"gold" : 2000
+					},
+					"upgrades" : "dwellingUpLvl2",
+					"requires" : [ "horde1" ]
+				},
+				"special2" :
+				{
+					"description" : "The Looking Tower reveals the city's surroundings on the Adventure Map within a distance of 20 cells..",
+					"name" : "Looking Tower",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"requires" : [ "fort" ],
+					"bonuses": [
+						{ "type": "SIGHT_RADIUS", "val": 15 }, // 5 base + 15 bonus = 20 tiles range
+					]
+				},
+				"special3" :
+				{
+					"description" : "If a city has a Library, each level of the Mages Guild makes one additional spell available to heroes.",
+					"name" : "library",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 5,
+						"ore" : 5,
+						"sulfur" : 5,
+						"crystal" : 5,
+						"gems" : 5,
+						"gold" : 1000
+					},
+					"type" : "library",
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"fort"
+						]
+					]
+				},
+				"special4" :
+				{
+					"description" : "The Dragon Constellation teach you new ways to focus your knowledges (+1 Knowledge).",
+					"name" : "Dragon Constellation",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"requires" : [ "mageGuild1" ],
+					"configuration" : {
+						"visitMode" : "hero",
+						"rewards" : [
+							{
+								"message" : "The Dragon Constellation teach you new ways to focus your knowledges (+1 Knowledge)",
+								"primary" : { "knowledge" : 1 }
+							}
+						]
+					}
+				},
+				"grail" :
+				{
+					"description" : "The Half-Moon Of Sorcery increases  5000 gold to the kingdom's treasury daily, increases creature growth in the castle by 50%. Reveals the entire world map and increases the Knowledge level of any defending hero by 15 points.",
+					"name" : "Half-Moon Of Sorcery",
+					"bonuses": [
+						{ "type": "PRIMARY_SKILL", "subtype": "primarySkill.knowledge", "val": 15, "propagator" : "PLAYER"},
+						{ "type": "COMBAT_MANA_BONUS", "val": 150, "propagator" : "PLAYER" },
+						{ "type": "FULL_MAP_SCOUTING" }
+					]
+				},
+				"dwellingLvl1" : {
+					"description" : "The Workshop allows you to recruit Gremlins.",
+					"name" : "Workshop",
+					"cost" : {
+						"gold" : 300,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"requires" : [ "fort" ]
+				},
+				"dwellingLvl2" : {
+					"description" : "The Parapet allow you to recruit Gargoyles.",
+					"name" : "Parapet",
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 10
+					},
+					"requires" : [ "dwellingLvl1" ]
+				},
+				"dwellingLvl3" : {
+					"description" : "The Golem Factory allows you to recruit Stone Golems.",
+					"name" : "Golem Factory",
+					"cost" : {
+						"gold" : 1500,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"requires" : [ "dwellingLvl1" ]
+				},
+				"dwellingLvl4" : {
+					"description" : "The Hermit's Cave allows you to recruit Hermits.",
+					"name" : "Hermit's Cave",
+					"cost" : {
+						"wood" : 3,
+						"mercury" : 3,
+						"ore" : 3,
+						"sulfur" : 3,
+						"crystal" : 3,
+						"gems" : 3,
+						"gold" : 2000
+					},
+					"requires" : [ "allOf", [ "mageGuild1" ], [ "dwellingLvl2" ], [ "dwellingLvl3" ] ]
+				},
+				"dwellingLvl5" : {
+					"description" : "The Mosque of Gloom allows you to recruit Mercenaries.",
+					"name" : "Mosque of Gloom",
+
+					"cost" : {
+						"wood" : 10,
+						"ore" : 5,
+						"gold" : 3000
+					},
+					"requires" : [ "dwellingLvl4" ]
+				},
+				"dwellingLvl6" : {
+					"description" : "The Tower of Illusions allow you to recruit Magicians.",
+					"name" : "Tower of Illusions",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 5,
+						"ore" : 5,
+						"sulfur" : 5,
+						"crystal" : 5,
+						"gems" : 5,
+						"gold" : 3000
+					},
+					"requires" : [ "dwellingLvl4" ]
+				},
+				"dwellingLvl7" : {
+					"description" : "The Dragon's Cave allows you to recruit Red Dragons.",
+					"name" : "Dragon's Cave",
+					"cost" : {
+						"gold" : 12000,
+						"wood" : 10,
+						"ore" : 10,
+						"mercury" : 15
+					},
+					"requires" : [ "allOf", [ "dwellingLvl5" ], [ "dwellingLvl6" ] ]
+				},
+
+				"dwellingUpLvl1" : {
+					"description" : "The Upg. Workshop allows you to recruit Gloom Gremlins.",
+					"name" : "Upg. Workshop",
+					"cost" : {
+						"gold" : 1000
+					},
+					"upgrades" : "dwellingLvl1"
+				},
+				"dwellingUpLvl2" : {
+					"description" : "The Upg. Parapet allow you to recruit Black Gargoyles.",
+					"name" : "Upg. Parapet",
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 5,
+					},
+					"upgrades" : "dwellingLvl2"
+				},
+				"dwellingUpLvl3" : {
+					"description" : "The Upg. Golem Factory allows you to recruit Iron Golems.",
+					"name" : "Upg. Golem Factory",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 5
+					},
+					"upgrades" : "dwellingLvl3"
+				},
+				"dwellingUpLvl4" : {
+					"description" : "The Upg. Hermit's Cave allows you to recruit Gloom Hermits.",
+					"name" : "Upg. Hermit's Cave",
+					"cost" : {
+						"gold" : 2500,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"requires" : [ "special3" ],
+					"upgrades" : "dwellingLvl4"
+				},
+				"dwellingUpLvl5" : {
+					"description" : "The Upg.  Mosque of Gloom allows you to recruit Renegades.",
+					"name" : "Upg.  Mosque of Gloom",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 10,
+						"ore" : 5
+					},
+					"upgrades" : "dwellingLvl5"
+				},
+				"dwellingUpLvl6" : {
+					"description" : "The Upg. Tower of Illusions allow you to recruit Enchanters.",
+					"name" : "Upg. Tower of Illusions",
+					"cost" : {
+						"wood" : 2,
+						"mercury" : 2,
+						"ore" : 2,
+						"sulfur" : 2,
+						"crystal" : 2,
+						"gems" : 2,
+						"gold" : 4000
+					},
+					"upgrades" : "dwellingLvl6"
+				},
+				"dwellingUpLvl7" : {
+					"description" : "The Upg. Dragon's Cave allows you to recruit Black Dragons.",
+					"name" : "Upg. Dragon's Cave",
+					"cost" : {
+						"wood" : 7,
+						"mercury" : 20,
+						"ore" : 7,
+						"sulfur" : 7,
+						"crystal" : 7,
+						"gold" : 18000
+					},
+					"upgrades" : "dwellingLvl7"
+				}
+			}
+		}
+	}
+}
+

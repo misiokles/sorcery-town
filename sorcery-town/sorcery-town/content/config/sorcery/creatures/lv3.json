@@ -1,0 +1,64 @@
+{
+	"solv3" : {
+		"name" : {
+			"plural" : "Stone Golems",
+			"singular" : "Stone Golem"
+		},
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 8
+		},
+		"faction" : "sorcery",
+		"aiValue" : 336,
+		"attack" : 7,
+		"hasDoubleWeek" : true,
+		"cost" : {
+			"gold" : 150
+		},
+		"damage" : {
+			"min" : 4,
+			"max" : 5
+		},
+		"defense" : 10,
+		"fightValue" : 333,
+		"graphics" : {
+			"animation" : "sorcery/battle/lv3.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "sorcery/map/lv3.def",
+			"iconSmall" : "sorcery/iconsSmall/lv3.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv3.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 6,
+		"hitPoints" : 30,
+		"level" : 3,
+		"upgrades" : [
+			"solv3up"
+		],
+		"sound" : {
+			"attack": "SGLMATTK.wav",
+			"defend": "SGLMDFND.wav",
+			"killed": "SGLMKILL.wav",
+			"move": "SGLMMOVE.wav",
+			"wince": "SGLMWNCE.wav"
+		},
+		"speed" : 3,
+		"abilities":
+		{
+			"nonliving" :
+			{
+				"type" : "NON_LIVING"
+			},
+			"magicResistance" :
+			{
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "spellSchool.any",
+				"val" : 50
+			}
+		}
+	}
+}

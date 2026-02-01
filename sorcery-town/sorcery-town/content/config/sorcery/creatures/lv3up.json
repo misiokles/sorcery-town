@@ -1,0 +1,61 @@
+{
+	"solv3up" : {
+		"name" : {
+			"plural" : "Iron Golems",
+			"singular" : "Iron Golem"
+		},
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 8
+		},
+		"faction" : "sorcery",
+		"aiValue" : 359,
+		"attack" : 9,
+		"hasDoubleWeek" : true,
+		"cost" : {
+			"gold" : 200
+		},
+		"damage" : {
+			"min" : 4,
+			"max" : 5
+		},
+		"defense" : 10,
+		"fightValue" : 357,
+		"graphics" : {
+			"animation" : "sorcery/battle/lv3up.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "sorcery/map/lv3up.def",
+			"iconSmall" : "sorcery/iconsSmall/lv3up.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv3up.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 6,
+		"hitPoints" : 30,
+		"level" : 3,
+		"sound" : {
+			"attack": "IGLMATTK.wav",
+			"defend": "IGLMDFND.wav",
+			"killed": "IGLMKILL.wav",
+			"move": "IGLMMOVE.wav",
+			"wince": "IGLMWNCE.wav"
+		},
+		"speed" : 5,
+		"abilities":
+		{
+			"nonliving" :
+			{
+				"type" : "NON_LIVING"
+			},
+			"magicResistance" :
+			{
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "spellSchool.any",
+				"val" : 75
+			}
+		}
+	}
+}

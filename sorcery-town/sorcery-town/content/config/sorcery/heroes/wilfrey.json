@@ -1,0 +1,46 @@
+{
+	"wilfrey" : {
+		"class" : "soFreemason",
+		"female" : false,
+		"texts" : {
+			"name" : "Wilfrey",
+			"biography" : "nothing yet",
+			"specialty" : {
+				"description" : "{Gargoyles or Black Gargoyles}\r\n\r\nIncreases Speed of any Gargoyles or Black Gargoyles by 1 and their Attack and Defense skills by 5% for every 2 levels (rounded up)",
+				"tooltip" : "Creature Bonus: Gargoyles",
+				"name" : "Gargoyles"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/wilfrey/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/wilfrey/spec-large.png",
+			"large" : "sorcery/heroes/wilfrey/portrait-large.png",
+			"small" : "sorcery/heroes/wilfrey/portrait-small.png"
+		},
+       "spellbook" : [
+			
+		],
+		
+		"army" :
+		[
+			{ "creature" : "solv2", "min" : 3, "max" : 5 },
+			{ "creature" : "solv2", "min" :  3, "max" :  5 },
+			{ "creature" : "solv2", "min" :  3, "max" :  5 }
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "scouting"
+			},
+			{
+				"level" : "basic",
+				"skill" : "mysticism"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "solv2"
+		}
+	}
+}

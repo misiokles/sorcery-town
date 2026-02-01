@@ -1,0 +1,46 @@
+{
+	"sosarakin" : {
+		"class" : "soFreemason",
+		"female" : false,
+		"texts" : {
+			"name" : "Sorcery Sarakin",
+			"biography" : "nothing yet",
+			"specialty" : {
+				"description" : "{Hermits or Gloom Hermits}\r\n\r\nIncreases Speed of any Hermits or Gloom Hermits by 1 and their Attack and Defense skills by 5% for every 4 levels (rounded up)",
+				"tooltip" : "Creature Bonus: Hermits",
+				"name" : "Hermits"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/sosarakin/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/sosarakin/spec-large.png",
+			"large" : "sorcery/heroes/sosarakin/portrait-large.png",
+			"small" : "sorcery/heroes/sosarakin/portrait-small.png"
+		},
+
+		"spellbook" : [
+			"haste"
+		],
+		"army" :
+		[
+			{ "creature" : "solv1", "min" : 9, "max" : 15 },
+			{ "creature" : "solv2", "min" :  6, "max" :  9 },
+			{ "creature" : "solv3", "min" :  3, "max" :  6 }
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			},
+			{
+				"level" : "basic",
+				"skill" : "scholar"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "solv4"
+		}
+	}
+}

@@ -1,0 +1,50 @@
+{
+	"solv5up" : {
+		"name" : {
+			"plural" : "Renegades",
+			"singular" : "Renegade"
+		},
+		"advMapAmount" : {
+			"max" : 18,
+			"min" : 16
+		},
+		"faction" : "sorcery",
+		"aiValue" : 1182,
+		"attack" : 13,
+		"doubleWide" : true,
+		"cost" : {
+			"gold" : 650
+		},
+		"damage" :
+		{
+			 "min" : 16,
+			 "max" : 18
+		},
+		"defense" : 12,
+		"fightValue" : 1063,
+		"graphics" : {
+			"animation" : "sorcery/battle/lv5up.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "sorcery/map/lv5up.def",
+			"iconSmall" : "sorcery/iconsSmall/lv5up.bmp",
+			"iconLarge" : "sorcery/iconsBig/lv5up.bmp",
+			"timeBetweenFidgets" : 1
+		},
+
+		"growth" : 3,
+		"hitPoints" : 40,
+		"level" : 5,
+		"sound" : {
+			"attack": "CAVAATTK.wav",
+			"defend": "CAVADFND.wav",
+			"killed": "CAVAKILL.wav",
+			"move": "CAVAMOVE.wav",
+			"wince": "CAVAWNCE.wav"
+		},
+		"speed" : 10
+		}
+}

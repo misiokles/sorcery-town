@@ -1,0 +1,46 @@
+{
+	"somerini" : {
+		"class" : "soWitch",
+		"female" : false,
+		"texts" : {
+			"name" : "Sorcery Merini",
+			"biography" : "nothing yet",
+			"specialty" :
+			{
+				"description" : "Casts Chain Lightning with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units.)",
+				"tooltip" : "Spell Bonus: Chain Lightning",
+				"name" : "Chain Lightning"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "sorcery/heroes/somerini/spec-small.png",
+			"specialtyLarge" : "sorcery/heroes/somerini/spec-large.png",
+			"large" : "sorcery/heroes/somerini/portrait-large.png",
+			"small" : "sorcery/heroes/somerini/portrait-small.png"
+		},
+		"spellbook": [ "chainLightning" ],
+		"army" :
+		[
+			{ "creature" : "solv1", "min" : 9, "max" : 15 },
+			{ "creature" : "solv2", "min" :  6, "max" :  9 },
+			{ "creature" : "solv3", "min" :  3, "max" :  6 }
+		],
+		"skills":
+		[
+			{ "skill" : "wisdom", "level": "basic" },
+			{ "skill" : "sorcery", "level": "basic" }
+		],
+		"specialty" : {
+			"bonuses" : {
+				"chainLightning" : {
+					"subtype" : "spell.chainLightning",
+					"type" : "SPECIAL_SPELL_LEV",
+					"updater" : "TIMES_HERO_LEVEL",
+					"val" : 3
+	        	}
+			}
+		}
+	}
+}
+
+

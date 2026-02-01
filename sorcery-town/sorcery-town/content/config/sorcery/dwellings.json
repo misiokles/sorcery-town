@@ -1,0 +1,80 @@
+{
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"soWorkshop" : {
+				"name" : "Workshop",
+				"creatures" : [[ "solv1" ]],
+				"templates" : {
+					"default" : {
+						"animation" : "sorcery/adventure-map/dwelling-1",
+						"mask" : [ "VVV", "VBB", "VBA" ]
+					}
+				}
+			},
+			"soParapet" : {
+				"name" : "Parapet",
+				"creatures" : [[ "solv2" ]],
+				"templates" : {
+					"default" : {
+						"animation" : "sorcery/adventure-map/dwelling-2",
+						"mask" : [ "VVV","VVV", "VBB", "VBA" ]
+
+					}
+				}
+			},
+			"soGolemFactory" : {
+				"name" : "Golem Factory",
+				"creatures" : [[ "solv3" ]],
+				"templates" : {
+					"default" : {	
+						"animation" : "sorcery/adventure-map/dwelling-3",
+						"mask" : [ "VVV","VVV", "VBB", "VAB" ]
+					}
+				}
+			},
+			"soHermit'sCave" : {
+				"name" : "Hermit's Cave",
+				"creatures" : [[ "solv4" ]],
+				"templates" : {
+					"default" : {
+						"animation" : "sorcery/adventure-map/dwelling-4",
+						"mask" : [ "VVV","VVV", "BBB", "BBA" ]
+					}
+				}
+			},
+			"soMosqueOfGloom" : {
+				"name" : "Mosque of Gloom",
+				"creatures" : [[ "solv5" ]],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "sorcery/adventure-map/dwelling-5",
+						"mask" : [ "VVV","VVV", "VBB", "VBA" ]
+					}
+				}
+			},
+			"soTowerOfIllusions" : {
+				"name" : "Tower of Illusions",
+				"creatures" : [[ "solv6" ]],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "sorcery/adventure-map/dwelling-6",
+						"mask" : [ "VVV", "VBB", "VBA" ]
+					}
+				}
+			},
+			"soDragon'sCave" : {
+				"name" : "Dragon's Cave",
+				"creatures" : [[ "solv7" ]],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "sorcery/adventure-map/dwelling-7",
+						"mask" : [ "VVV","VVV", "BBB", "BAB" ]
+					}
+				}
+			}
+		}		
+	}
+}
